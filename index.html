@@ -46,10 +46,11 @@ th,td{text-align:left;vertical-align:top;padding:16px 24px 16px 0;border-top:1px
 thead th{border-top:0;color:var(--mut);font-weight:400}
 td:last-child{font-weight:700}
 .links a{display:inline-block;padding:8px 0;margin-left:24px}
-footer .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
-footer .links a:first-child{margin-left:0}
+.con h3{margin-top:56px}
+.find{list-style:none;padding:0;margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px 32px}
+.find a{display:inline-block;padding:8px 0;font-size:20px;font-weight:700}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:16px}
-@media(max-width:720px){.hero{padding-block:48px 64px}.svc,ol,.work{grid-template-columns:1fr}.links a{margin-left:16px}th,td{padding-right:16px}section{padding:52px 0}}
+@media(max-width:720px){.hero{padding-block:48px 64px}.svc,ol,.work{grid-template-columns:1fr}.find{grid-template-columns:1fr 1fr}.links a{margin-left:16px}th,td{padding-right:16px}section{padding:52px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -112,8 +113,15 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
 <h2>What do you want to build next?</h2>
 <p>Write a few lines about the app and the problem. A screenshot helps.</p>
 <a class="btn" href="mailto:zivesto.official@gmail.com">zivesto.official@gmail.com</a>
+<h3 id="find">Find us on</h3>
+<ul class="find" aria-labelledby="find">
+<li><a href="https://contra.com/faiz_khan_svjiyf6v">Contra</a><p>React services with fixed starting prices</p></li>
+<li><a href="https://www.linkedin.com/in/faiz-khan-35b615459/">LinkedIn</a><p>Faiz Khan, founder</p></li>
+<li><a href="https://github.com/zivestoofficial">GitHub</a><p>The code behind every demo</p></li>
+<li><a href="https://www.youtube.com/@zivesto">YouTube</a><p>Our channel</p></li>
+</ul>
 </div></section>
 </main>
-<footer><div class="w">Zivesto<nav class="links" aria-label="Profiles"><a href="https://github.com/zivestoofficial">GitHub</a><a href="https://www.linkedin.com/in/faiz-khan-35b615459/">LinkedIn</a><a href="https://contra.com/faiz_khan_svjiyf6v">Contra</a><a href="https://www.youtube.com/@zivesto">YouTube</a></nav></div></footer>
+<footer><div class="w">Zivesto</div></footer>
 </body>
 </html>
