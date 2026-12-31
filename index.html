@@ -33,15 +33,28 @@ ol li{counter-increment:s}
 ol b{display:block;font-size:20px;margin-bottom:6px}
 ol b::before{content:counter(s) ". ";color:var(--cy)}
 .con .btn{margin-top:24px}
+.work{display:grid;grid-template-columns:3fr 2fr;gap:24px 48px;align-items:center;margin-bottom:64px}
+.work img{display:block;width:100%;height:auto;border-radius:6px}
+.work p,.note{color:var(--mut)}
+.work p{margin:8px 0 12px}
+.work .go{color:var(--ink)}
+.work .go a,.more a{display:inline-block;padding:8px 0;margin-right:24px}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-bottom:24px}
+caption{text-align:left;font-size:24px;font-weight:700;margin-bottom:12px}
+th,td{text-align:left;vertical-align:top;padding:16px 24px 16px 0;border-top:1px solid var(--line)}
+thead th{border-top:0;color:var(--mut);font-weight:400}
+td:last-child{font-weight:700}
+.links a{display:inline-block;padding:8px 0;margin-left:24px}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:16px}
-@media(max-width:720px){.hero{padding-block:48px 64px}.svc,ol{grid-template-columns:1fr}section{padding:52px 0}}
+@media(max-width:720px){.hero{padding-block:48px 64px}.svc,ol,.work{grid-template-columns:1fr}.links a{margin-left:16px}th,td{padding-right:16px}section{padding:52px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header><div class="w">
 <div class="brand"><svg viewBox="185 180 430 440" aria-hidden="true"><path fill="#f8fafc" d="M245 190H605V290H195ZM195 510H605L555 610H195Z"/><path fill="#22d3ee" d="M470 312H600L330 488H200Z"/></svg>Zivesto</div>
-<a href="#contact">Contact</a>
+<nav class="links"><a href="#work">Work</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero w">
@@ -49,15 +62,35 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
 <p>Zivesto builds new web apps, upgrades older ones, and fixes the bugs and slow pages your users complain about. We work with Angular, React, TypeScript and Node.js.</p>
 <a class="btn" href="#contact">Tell us what you need</a>
 </div>
-<section><div class="w">
-<h2>What we do</h2>
-<div class="svc"><h3>Build</h3><p>New web apps, dashboards and admin panels, from a first idea or a finished design.</p></div>
-<div class="svc"><h3>Upgrade</h3><p>Older Angular apps moved to supported versions, Create React App projects moved to Vite, and old packages brought up to date, one step at a time.</p></div>
-<div class="svc"><h3>Fix</h3><p>Bugs, slow pages and the small things that annoy users. We find the cause first, then change as little as possible.</p></div>
+<section id="work"><div class="w">
+<h2>Try our work</h2>
+<div class="work">
+<a href="invoice-desk/"><img src="invoice-desk.png" width="1280" height="800" alt="Invoice Desk: a list of invoices with the money waiting, overdue and paid"></a>
+<div><h3>Invoice Desk</h3>
+<p>Write, send and track invoices. The browser and the server share one set of rules, so totals always match. Built with Angular, Node.js and SQLite.</p>
+<p class="go"><a href="invoice-desk/">Open the demo</a><a href="https://github.com/zivestoofficial/invoice-desk">Read the code</a></p></div>
+</div>
+<div class="work">
+<a href="clinic-booking-dashboard/"><img src="clinic.png" width="1280" height="640" loading="lazy" alt="Clinic bookings: today's patients beside a chart of the next seven days"></a>
+<div><h3>Clinic bookings</h3>
+<p>Book, move and cancel appointments. It stops two bookings for the same doctor at the same time. Built with React and TypeScript.</p>
+<p class="go"><a href="clinic-booking-dashboard/">Open the demo</a><a href="https://github.com/zivestoofficial/clinic-booking-dashboard">Read the code</a></p></div>
+</div>
+<div class="tbl" tabindex="0" role="region" aria-label="Upgrade results"><table>
+<caption>Upgrades: the same app, before and after</caption>
+<thead><tr><th scope="col">Work</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+<tbody>
+<tr><td>Slow Angular page</td><td>Lighthouse score 48, 25 MB to load</td><td>Lighthouse score 99, 99 KB to load</td></tr>
+<tr><td>Create React App to Vite</td><td>1,304 packages, 40 with known security problems</td><td>118 packages, 0 with known security problems</td></tr>
+</tbody></table></div>
+<p class="more"><a href="https://github.com/zivestoofficial/upgrade-examples">See the code before and after</a></p>
+<p class="note">These are our own sample products, not client work. All names and numbers in the demos are made up, and the slow page was made slow on purpose.</p>
 </div></section>
 <section><div class="w">
-<h2>Sample work</h2>
-<div class="svc"><h3>Clinic bookings</h3><div><p>A React dashboard we built to show how we work: search, filters, booking rules, tests and a phone layout. It is a sample, not client work, and all the data is made up.</p><p><a href="https://zivestoofficial.github.io/clinic-booking-dashboard/">Open the demo</a> or <a href="https://github.com/zivestoofficial/clinic-booking-dashboard">read the code</a>.</p></div></div>
+<h2>What we do</h2>
+<div class="svc"><h3>Build</h3><p>Dashboards, admin panels, booking and billing tools, and the Node.js APIs behind them. From a first idea or a finished design.</p></div>
+<div class="svc"><h3>Upgrade</h3><p>Older Angular apps moved to supported versions, Create React App projects moved to Vite, and old packages brought up to date, one step at a time.</p></div>
+<div class="svc"><h3>Fix</h3><p>Bugs, slow pages and the small things that annoy users. We find the cause first, then change as little as possible.</p></div>
 </div></section>
 <section><div class="w">
 <h2>How a project runs</h2>
